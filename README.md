@@ -234,6 +234,7 @@ __Paid Social__ advertising allows businesses to reach a larger audience than th
 
 ### Paid Social Resources
 - [2023 Social Media Image Sizes for All Networks [CHEATSHEET]](https://blog.hootsuite.com/social-media-image-sizes-guide/) - The most recent image size specifications for different social media networks, including Instagram, Twitter, Facebook, LinkedIn, and more.
+- [UGC Rates Calculator](https://ugcratescalculator.com/) - Free interactive UGC and paid-social creative pricing calculator with a 2026 creator rate benchmark (base video medians, paid ad usage rights, whitelisting/Spark Ads, and extra hooks).
 
 ## Press Releases
 - [Cision PRWeb](https://service.prweb.com/) - Reach the right audiences and gain more media visibility with Cision PR Newswire, the industry's largest, most trusted press release distribution network. 
