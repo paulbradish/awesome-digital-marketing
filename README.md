@@ -234,6 +234,7 @@ __Paid Social__ advertising allows businesses to reach a larger audience than th
 
 ### Paid Social Resources
 - [2023 Social Media Image Sizes for All Networks [CHEATSHEET]](https://blog.hootsuite.com/social-media-image-sizes-guide/) - The most recent image size specifications for different social media networks, including Instagram, Twitter, Facebook, LinkedIn, and more.
+- [Seller Tool Shed ROAS Calculator](https://sellertoolshed.com/roas-calculator/) - Compares a campaign’s return on ad spend with its break-even point using ad spend, attributed revenue, and margin before ads.
 
 ## Press Releases
 - [Cision PRWeb](https://service.prweb.com/) - Reach the right audiences and gain more media visibility with Cision PR Newswire, the industry's largest, most trusted press release distribution network. 
