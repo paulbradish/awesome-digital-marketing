@@ -392,6 +392,7 @@ __QR (Quick Response) Codes__ are two-dimensional code originally intended for t
 - [Adobe QR Code Generator](https://express.adobe.com/tools/qr-code-generator/) - Make a QR code for free that you can use in your branding, marketing, and more to easily direct customers to your website.
 - [QR Code Generator](https://www.qr-code-generator.com/) - A QR code generator powered by Bitly. It contains all of the features you would expect.
 - [QR Code Monkey](https://www.qrcode-monkey.com/) - Create custom QR Codes with Logo, Color and Design for free. This QR Code Maker offers free vector formats for better print quality.
+-  [500Toolbox QR Code Generator](https://www.500toolbox.com/tools/misc/qr-code-generator) - Create free QR codes for URLs, WiFi, email, phone, SMS, vCards, text and locations, with PNG, SVG, JPEG and PDF downloads and no signup.
 
 ### URL Shorteners
 __URL shorteners__, also known as a link shorteners, are services designed to turn long and complicated URLs into shorter, easier to type and more memorable URLs. These services are not to be underestimated and can have a dramatic impact on your marketing efforts- especially when branded and/or customized. (ex. example.to/short versus www.example.com/articles/howto/how-to-shorten-a-url/)
