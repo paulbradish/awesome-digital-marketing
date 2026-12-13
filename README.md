@@ -203,6 +203,7 @@ __Competitive Intelligence__ is all about learning about what your competitors a
    - [Getting Started Collection](https://ifttt.com/explore/getting-started-collection) - Some of the most popular Applets to help you get started.
    - [Google Sheets Applets](https://ifttt.com/google_sheets) - Popular Google Sheets workflows & automations.
    - [YouTube Applets](https://ifttt.com/youtube) - Popular YouTube workflows & automations.
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Use an AI agent to monitor market conversations, schedule approved LinkedIn content, qualify prospects by offer, and track opportunities.
 
 ## Paid Search
 Increase the visibility of a website in search engine results pages (SERPs) by paying for ad placement on specific keywords and search phrases.
