@@ -142,6 +142,7 @@ __Competitive Intelligence__ is all about learning about what your competitors a
 - [How to Write Headlines That Work](https://copyblogger.com/how-to-write-headlines-that-work/)
 - [What is Copywriting? Definition & Tips](https://neilpatel.com/blog/ultimate-guide-to-copywriting/)
 ### Writing Tools
+- [Best IG Captions Instagram Caption Generator](https://bestigcaptions.com/instagram-caption-generator/) - Free tool to generate copy-and-paste Instagram captions by mood and topic.
 - [Capitalize My Title](https://capitalizemytitle.com/) - Makes title capitalization easy. Automatically capitalize and case convert to Title Case (in AP, APA, Chicago, MLA, BB, AMA), sentence case, UPPERCASE, lowercase, and more.
 - [Grammarly](https://www.grammarly.com/) - A cloud-based typing assistant that helps you write mistake-free in Gmail, Facebook, Twitter, LinkedIn, and any other app you use. _Even the free version is fantastic and has helped me catch a few grammatical errors that would have looked messy and unprofessional._
 - [Hemmingway Editor](https://hemingwayapp.com/) - Makes your writing bold and clear. It's like a spellchecker, but for style. It makes sure that your reader will focus on your message, not your prose.
