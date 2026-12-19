@@ -51,6 +51,7 @@ __Account Based Marketing__ is a strategic marketing approach where B2B companie
 - [6sense](https://6sense.com/) - Reveals revenue insights that lead to a high-quality pipeline, eliminating guesswork & empowering your revenue team with more data and visibility.
 - [Lead Forensics](https://www.leadforensics.com/) - Uncover your anonymous B2B website visitors and fuel your business growth.
 - [Zoominfo](https://www.zoominfo.com/) - Data to connect with and close your most valuable buyers — all in one operating system.
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and operational workflow automation with human approval gates.
 
 ## Analytics
 Analytics is the process of examining and interpreting large sets of data in order to uncover patterns, gain insights, and drive smart marketing decisions. This involves using various tools and techniques to extract meaning from data, including statistical analysis, machine learning, and data visualization. The goal of __Data Analytics__ is to turn raw data into actionable insights that can be used to improve business operations, identify new opportunities, and solve complex problems.
