@@ -131,6 +131,7 @@ __Competitive Intelligence__ is all about learning about what your competitors a
 - [Explain Paper](https://www.explainpaper.com/) - Use AI to paraphrase and summarize technical documents. This is really helpful during the research phase if you're not quite grasping a topic.
 - [Google Trends](https://trends.google.com/trends/) - Explore what the world is searching (on Google).
 - [People Also Ask](https://www.neuraltext.com/ai/people-also-ask) - Get dozens of popular questions your audience also asked and discover untapped content opportunities.
+- [SwipeHarbor](https://swipeharbor.com/) - Cross-platform ad intelligence, live market & funnel trends, and creative research across 13 ad networks (AppLovin/Axon, Meta, NewsBreak, Outbrain/Teads, Taboola, MGID, YouTube, and Rumble) with free Funnel Audit and Brand Ad Lookup tools.
 
 ## Publishing Platforms
 - [Medium](https://medium.com/) - An open platform where readers find dynamic thinking, and where expert and undiscovered voices can share their writing on any topic.
