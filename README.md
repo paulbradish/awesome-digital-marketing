@@ -219,6 +219,7 @@ Increase the visibility of a website in search engine results pages (SERPs) by p
   
 ### Paid Search Software (SaaS)
 - [MarinOne](https://www.marinsoftware.com/solutions/paid-search) - Identify growth opportunities and maximize revenue across Google, Microsoft, Apple Search Ads, and more. Leverage audience, revenue, and contextual data from any source to drive campaign performance and growth.
+- [Synter](https://synterai.com/mcp) - Open-source (MIT) Universal Ads MCP and paid media platform for cross-channel reporting, Google Ads GAQL diagnostics, tracking audits, and approval-gated campaign management across Google, Microsoft, Meta, LinkedIn, Reddit, Apple Search Ads, and 30+ ad networks.
 
 ## Paid Social
 __Paid Social__ advertising allows businesses to reach a larger audience than they might be able to through organic social media marketing alone. It also offers more advanced targeting options, allowing businesses to reach specific demographics or target users based on their interests, behaviors, or location.
